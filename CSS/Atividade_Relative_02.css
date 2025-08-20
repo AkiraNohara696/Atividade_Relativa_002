@@ -1,0 +1,94 @@
+#fundo{
+
+    width: 80%; 
+    height: 800px;
+    margin: auto;
+    text-align: center;
+
+}
+
+#camada01{
+
+    padding-top: 30px;
+    padding-bottom: 50px;
+    position: relative;
+    background-color: aqua;
+    text-align: center;
+    font-size: 40px;
+    
+
+}
+
+#camada02{
+    background-color: gray;
+    position: relative;
+    width: 20%;
+    height: 675px;
+    float: left;
+    text-align: left;
+}
+
+#camada03{
+    position: relative;
+    background-color: blue;
+    width: 60%;
+    height: 675px;
+    float: left;
+    text-align: left;
+}
+
+#camada04{
+    position: relative;
+    background-color: gray;
+    float: left;
+    width: 20%;
+    height: 675px;
+    text-align: left;
+}
+
+
+#camada05{
+
+    position: relative;
+    height: 80px;
+    width: 100%;
+    background-color: brown;
+    clear: left;
+    text-align: left;
+
+}
+
+#camada06{
+    position: absolute;
+    height: 30px;
+    width: 30px;
+    top: 650px;
+    left: 1000px;
+
+}
+
+#camada07{
+
+    position: absolute;
+    color: white;
+    top: 19%;
+    left: 75%;
+    background-color: white;
+    width: 200px;
+    height: 200px;
+
+}
+
+#camada08{
+
+    position: absolute;
+    color: white;
+    top: 48%;
+    left: 75%;
+    background-color: white;
+    width: 200px;
+    height: 200px;
+
+}
+
+
