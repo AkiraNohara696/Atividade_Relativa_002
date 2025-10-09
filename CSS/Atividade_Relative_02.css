@@ -76,7 +76,6 @@
     background-color: white;
     width: 200px;
     height: 200px;
-
 }
 
 #camada08{
@@ -92,3 +91,8 @@
 }
 
 
+#separador{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
